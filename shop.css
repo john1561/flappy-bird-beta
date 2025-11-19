@@ -1,0 +1,67 @@
+
+#bgVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+  object-fit: cover;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #def;
+  text-align: center;
+  padding: 30px;
+  overflow-x: hidden;
+}
+
+.shop-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 0 10px #aaa;
+}
+
+.carousel {
+  width: 300px;
+  overflow: hidden;
+  margin: 20px auto;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+}
+
+.shop-item {
+  flex: 0 0 100%;
+  padding: 10px;
+}
+
+.shop-item img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #333;
+}
+
+.carousel-controls button {
+  margin: 10px;
+}

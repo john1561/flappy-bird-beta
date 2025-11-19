@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flappy Math Bee - Shop</title>
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+  <video autoplay muted loop id="bgVideo">
+    <source src="source/vidbg.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+  <div class="shop-container">
+    <h1>Shop</h1>
+    <p>Your Coins: <span id="coinCount">0</span> 🪙</p>
+
+    <div class="carousel">
+      <div class="carousel-track">
+        <!-- Default bird (always unlocked) -->
+        <div class="shop-item" data-item="flappybird3">
+          <img src="source/flappybird3.png" alt="Default Flappy Bee">
+          <h3>Default Bird</h3>
+
+        </div>
+
+        <div class="shop-item" data-item="pink">
+          <img src="source/pinkbird.png" alt="Pink bird Skin">
+          <h3>Pink Bird Skin</h3>
+          <button onclick="buyItem('pink', 10)">Buy - 10 🪙</button>
+        </div>
+        <div class="shop-item" data-item="blue">
+          <img src="source/bluebird.png" alt="Blue bird Skin">
+          <h3>Blue Bird Skin</h3>
+          <button onclick="buyItem('blue', 12)">Buy - 12 🪙</button>
+        </div>
+        <div class="shop-item" data-item="zombie">
+          <img src="source/zombiebird.png" alt="Zombie Bird Skin">
+          <h3>Zombie Bird Skin</h3>
+          <button onclick="buyItem('zombie', 15)">Buy - 15 🪙</button>
+        </div>
+        <div class="shop-item" data-item="lizard">
+          <img src="source/lizardbird.png" alt="Lizard Bird Skin">
+          <h3>Lizard Bird Skin</h3>
+          <button onclick="buyItem('lizard', 18)">Buy - 18 🪙</button>
+        </div>
+        <div class="shop-item" data-item="einstein">
+          <img src="source/einsteinbird.png" alt="Einstein Bird Skin">
+          <h3>Einstein Bird Skin</h3>
+          <button onclick="buyItem('einstein', 20)">Buy - 20 🪙</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-controls">
+      <button onclick="prevSlide()">⬅️</button>
+      <button onclick="nextSlide()">➡️</button>
+    </div>
+    <audio id="bgmusic" src="source/bgmusic.mp3" loop></audio>
+
+    <a href="index.html">⬅️ Back to Game</a>
+
+    <script src="shop.js"></script>
+  </div>
+</body>
+</html>
